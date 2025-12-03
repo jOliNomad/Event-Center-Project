@@ -1,0 +1,211 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+*{
+    padding:0px;
+    margin:0px;
+    font-family: "Josefin Sans", sans-serif;
+    box-sizing: border-box;
+    
+}
+
+/* Header Section */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 20px;
+    right: 50px;
+    padding: 40px 100px;
+    position: fixed;
+    width: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+header .navigation li a{
+    color: rgb(155, 7, 135);
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 1.2em;
+    padding: 10px 15px;
+    margin: 0 10px;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.logo{
+    color: rgb(155, 7, 135);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 2.5rem;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.logo:hover{
+    color: antiquewhite;
+}
+
+header .navigation{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-direction: row;
+    margin-left: 70px;
+}
+
+header .navigation li a:hover{
+    color: antiquewhite;
+    transition: 0.3s;
+}
+
+.banner {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), 
+    url(https://thissongissick.com/wp-content/uploads/2025/03/1d52f6fc-b6fd-e427-e2f8-d34a4c96f5a0-750x500.jpg);
+    background-size: cover;
+}
+
+.banner h1{
+    font-size: 3em;
+    color: antiquewhite;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.banner p{
+    font-size: 1.2em;
+    color: antiquewhite;
+    text-align: center;
+    margin: 20px 0;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    background: rgb(155, 7, 135);
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: background 0.3s ease;
+    margin: 20px auto;
+}
+
+.btn:hover{
+    background: white;
+    color: rgb(155, 7, 135);
+}
+
+/* Contact Section */
+
+
+input[type=text], select, textarea {
+  width: 100%; 
+  padding: 12px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  box-sizing: border-box; 
+  margin-top: 6px; 
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+.container h2{
+    color: antiquewhite;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.label{
+    color: antiquewhite;
+}
+
+
+input[type=submit] {
+  background-color: rgb(155, 7, 135);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: antiquewhite;
+  color: rgb(155, 7, 135);
+}
+
+.container {
+  border-radius: 5px;
+  background-color: black;
+  padding: 20px;
+}
+
+/*Footer Section*/
+
+footer{
+    background-color: black;
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.08);
+}
+
+/* Media Queries */
+
+.menu-toggle{
+    color: antiquewhite;
+    text-shadow: black 2px 2px 4px;
+    font-size: 25px;
+    cursor: pointer;
+    display: none; /* Hidden by default unless we are on mobile it will show */
+}
+
+@media (max-width: 599px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col50 {
+        width: 100%;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin: 0px 20px;
+    }
+
+    .menu-toggle:hover{
+        color: rgb(155, 7, 135);
+    }
+
+    header .navigation li a{
+        display: none; /* Hide the links initially on mobile */
+        padding: 10px 0;
+        flex-direction: column;
+        position: absolute;
+        top: 60px; /* Position ourself below the navbar */
+        right: 20px;
+        background-color: black;
+        left: 0;
+        right: 0;
+        padding: 20px 0px;
+        z-index: 1; /* Staying on top of other elements */
+    }
+
+    .logo {
+        display: none;
+    }
+}

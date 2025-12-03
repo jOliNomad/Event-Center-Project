@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Festival Event Center</title>
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" 
+    />
+    <link rel="stylesheet" href="index.css" class="stylesheet"/>
+    </head>
+<body id="top">
+    <!-- Navigation Bar -->
+        <header class="sticky">
+            <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+            <a href="#" class="logo">Festival Event Center</a>
+                <ul class="navigation">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            
+        </header>
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="content">
+            <h1>Welcome to the Festival Event Center</h1>
+            <p>Your one-stop destination for all festival event needs!</p>
+            <a href="about.html" class="btn">About</a>
+            <a href="events.html" class="btn">Events</a>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menu");
+            menu.classList.toggle("active");
+        }
+    </script>
+
+    <!--Contact Section-->
+    <div class="container">
+  <form action="action_page.php">
+
+  <h2>Contact Us</h2>
+
+    <label for="fname" class="label">First Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+    <label for="lname" class="label">Last Name</label>
+    <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+    <label for="country" class="label">Country</label>
+    <select id="country" name="country">
+      <option value="australia">Australia</option>
+      <option value="canada">Canada</option>
+      <option value="usa">USA</option>
+      <option value="southamerica">South America</option>
+    </select>
+
+    <label for="subject" class="label">Subject</label>
+    <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+    <input type="submit" value="Submit">
+
+  </form>
+</div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Festival Event Center. All rights reserved.</p>
+    <div class="top">
+        <a href="top">Back to Top</a>
+    </div>
+    </footer>
+</body>
+</html>
+

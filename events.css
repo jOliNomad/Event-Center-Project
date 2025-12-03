@@ -1,0 +1,191 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+*{
+    padding:0px;
+    margin:0px;
+    font-family: "Josefin Sans", sans-serif;
+    box-sizing: border-box;
+    
+}
+
+/* Header Section */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 20px;
+    right: 50px;
+    padding: 40px 100px;
+    position: fixed;
+    width: 100%;
+}
+
+header .navigation li a{
+    color: rgb(155, 7, 135);
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 1.2em;
+    padding: 10px 15px;
+    margin: 0 10px;
+    text-shadow: 2px 2px 4px #000000;
+    
+}
+ 
+.logo{
+    color: rgb(155, 7, 135);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 2.5rem;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.logo:hover{
+    color: antiquewhite;
+}
+
+header .navigation{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-direction: row;
+    margin-left: 70px;
+}
+
+header .navigation li a:hover{
+    color: antiquewhite;
+    transition: 0.3s;
+}
+
+/* Event Content Section */
+
+.event-content{
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), 
+    url(https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/494159671_10237897909328484_7195167304634151116_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4liRjIxccqsQ7kNvwEJYf3f&_nc_oc=AdkEb5s70CkelGGtceFJXgGWGmtrRWHzVfn2konLKHMOzjhTtxthyHEVG66zjnz1HxBpj9bOJZHM28ZNe90__5bi&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=kQbEoFRHHzwYcve8Kp9oIA&oh=00_AfhVFO52wpQAHEVxVRCVPXWFn-bAh68fIUohjgnC4UE76g&oe=69257F76);
+    background-size: contain;
+}
+
+.event-content h2{
+    font-size: 3em;
+    color: rgb(155, 7, 135);
+    text-align: center;
+    text-decoration-line: underline;
+    text-shadow: 3px 3px 6px #000000;
+    padding-top: 35%;
+    padding-bottom: 15%;
+    
+    }
+
+.event-content h3{
+    font-size: 2em;
+    color: rgb(155, 7, 135);
+    text-align: center;
+    margin-top: 30px;
+    text-shadow: 2px 2px 4px #000000;
+    text-decoration: underline;
+}
+
+.event-content p{
+    font-size: 1.2em;
+    color: rgb(155, 7, 135);
+    text-align: center;
+    margin: 20px 0;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+.event-content img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    width: 50%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    
+}
+
+.updates h2{
+    font-size: 2.5em;
+    color: rgb(155, 7, 135);
+    text-align: center;
+
+    text-shadow: 2px 2px 4px #000000;
+    text-decoration: underline;
+}
+
+.updates h3{
+    font-size: 1.5em;
+    color: rgb(155, 7, 135);
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.updates p{
+    font-size: 1.2em;
+    color: antiquewhite;
+    text-align: center;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+/* Media Queries */
+
+.menu-toggle{
+    color: antiquewhite;
+    text-shadow: black 2px 2px 4px;
+    font-size: 25px;
+    cursor: pointer;
+    display: none; /* Hidden by default unless we are on mobile it will show */
+}
+
+@media (max-width: 599px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col50 {
+        width: 100%;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin: 0px 20px;
+    }
+
+    .menu-toggle:hover{
+        color: rgb(155, 7, 135);
+    }
+
+    header .navigation li a{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px; /* Position ourself below the navbar */
+        right: 20px;
+        background-color: black;
+        left: 0;
+        right: 0;
+        padding: 20px 0px;
+        z-index: 1; /* Staying on top of other elements */
+    }
+
+    .logo {
+        display: none;
+    }
+}
+
+/*Footer Section*/
+
+footer{
+    background-color: black;
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.08);
+    margin-top: 100%;
+}
